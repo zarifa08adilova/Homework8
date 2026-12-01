@@ -1,0 +1,14 @@
+C:\Users\6403Student\Documents\hm8\homework8\homework8\bin\Debug\net9.0\homework8.exe
+C:\Users\6403Student\Documents\hm8\homework8\homework8\bin\Debug\net9.0\homework8.deps.json
+C:\Users\6403Student\Documents\hm8\homework8\homework8\bin\Debug\net9.0\homework8.runtimeconfig.json
+C:\Users\6403Student\Documents\hm8\homework8\homework8\bin\Debug\net9.0\homework8.dll
+C:\Users\6403Student\Documents\hm8\homework8\homework8\bin\Debug\net9.0\homework8.pdb
+C:\Users\6403Student\Documents\hm8\homework8\homework8\obj\Debug\net9.0\homework8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\6403Student\Documents\hm8\homework8\homework8\obj\Debug\net9.0\homework8.AssemblyInfoInputs.cache
+C:\Users\6403Student\Documents\hm8\homework8\homework8\obj\Debug\net9.0\homework8.AssemblyInfo.cs
+C:\Users\6403Student\Documents\hm8\homework8\homework8\obj\Debug\net9.0\homework8.csproj.CoreCompileInputs.cache
+C:\Users\6403Student\Documents\hm8\homework8\homework8\obj\Debug\net9.0\homework8.dll
+C:\Users\6403Student\Documents\hm8\homework8\homework8\obj\Debug\net9.0\refint\homework8.dll
+C:\Users\6403Student\Documents\hm8\homework8\homework8\obj\Debug\net9.0\homework8.pdb
+C:\Users\6403Student\Documents\hm8\homework8\homework8\obj\Debug\net9.0\homework8.genruntimeconfig.cache
+C:\Users\6403Student\Documents\hm8\homework8\homework8\obj\Debug\net9.0\ref\homework8.dll
